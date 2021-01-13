@@ -11,3 +11,5 @@ Um den **Body** manuell zu erzeugen, klickt man entweder im _Aufgaben_-Tab des _
 Die erste Übungsaufgabe soll skizzenbasiert erledigt werden, dies bedeutet dass man eine neue **Skizze** mit dem Querschnitt des zu erstellenden 3D-Körpers anlegt und diese 2D-Skizze anschließend über einen Ziehbefehl (Extrudieren, Aufpolstern) dreidimensional macht.
 Im _Aufgaben_-Tab ist der Befehl _Neue Skizze anlegen_ zu wählen. Da der eben erstellte **Body** noch aktiv ist, wird die neue **Skizze** dem vorhandenen Body zugeordnet. Zunächst muss eine Ebene ausgewählt werden, auf der die neue Skizze angelegt werden soll. Hierbei eignen sich in FreeCAD besonders die automatisch in jedem **Body** enthaltenen KSYS-Ebenen: XY-Ebene (oben), XZ-Ebene (vorne), YZ-Ebene (seitlich). 
 Nach dem Klick auf den Befehl verändert sich die komplette Ansicht des 3D-Fensters in FreeCAD und schwenkt
+
+[Video zur Übung 01 - Winkelprofil](https://youtu.be/pMAwqGvX1Vg)

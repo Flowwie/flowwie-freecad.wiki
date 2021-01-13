@@ -14,4 +14,6 @@ Die erste Übungsaufgabe soll skizzenbasiert erledigt werden, dies bedeutet dass
 Im _Aufgaben_-Tab ist der Befehl _Neue Skizze anlegen_ zu wählen. Da der eben erstellte **Body** noch aktiv ist, wird die neue **Skizze** dem vorhandenen Body zugeordnet. Zunächst muss eine Ebene ausgewählt werden, auf der die neue Skizze angelegt werden soll. Hierbei eignen sich in FreeCAD besonders die automatisch in jedem **Body** enthaltenen KSYS-Ebenen: XY-Ebene (oben), XZ-Ebene (vorne), YZ-Ebene (seitlich). 
 Nach dem Klick auf den Befehl verändert sich die komplette Ansicht des 3D-Fensters in FreeCAD und schwenkt
 
+- vervollständigen und Bilder einfügen -
+
 [![Uebung 01 Video](https://img.youtube.com/vi/pMAwqGvX1Vg/0.jpg)](https://www.youtube.com/watch?v=pMAwqGvX1Vg)

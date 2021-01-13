@@ -1,4 +1,4 @@
-Die erste Übung besteht darin, mit FreeCAD 0.19 ein einfaches Winkelprofil zu konstruieren. Diese Aufgabe eignet sich sehr schön als erster Einstieg in die Welt des computer-aided-designs (CAD), da sie nur einfache Geometrie enthält und sich in kurzer Zeit realisieren lässt.
+Die erste Übung besteht darin, mit FreeCAD 0.19 ein einfaches **Winkelprofil** zu konstruieren. Diese Aufgabe eignet sich sehr schön als erster Einstieg in die Welt des computer-aided-designs (CAD), da sie nur einfache Geometrie enthält und sich in kurzer Zeit realisieren lässt.
 
 ![Rendering Aufgabe 01 Winkelprofil](https://github.com/Flowwie/flowwie-freecad/blob/master/exercise-images/Uebung_01_rendering.PNG)
 

@@ -1,6 +1,6 @@
 Die erste Übung besteht darin, mit FreeCAD 0.19 ein einfaches Winkelprofil zu konstruieren. Diese Aufgabe eignet sich sehr schön als erster Einstieg in die Welt des computer-aided-designs (CAD), da sie nur einfache Geometrie enthält und sich in kurzer Zeit realisieren lässt.
 
-** ZEICHNUNG DER Aufgabe 01 einfügen **
+![Rendering Aufgabe 01 Winkelprofil](https://github.com/Flowwie/flowwie-freecad/blob/master/exercise-images/Uebung_01_rendering.PNG)
 
 ### 1. Schritt - Start eines neuen FreeCAD Dokuments 
 Um die geforderte Aufgabe in FreeCAD umzusetzen, startet man zunächst im Programm ein neues Dokument. Dies geschieht entweder über den Befehl _Datei-> Neu_ oder über das Tastenkürzel (shortcut) _STRG+N_.

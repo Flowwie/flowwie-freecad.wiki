@@ -1,7 +1,7 @@
 | Menü:Typ | Vorschau | Hex-Code |
 | ------------- | ------------- | ---- |
 | **Anzeige: Farben** <br /> **Display: Colors**   | | |
-| **Auswahl:** Hervorhebung von Vorauswahl  | ![#e1e114](https://placehold.co/40x40/e1e114/e1e114.png)  | `#e1e114` |
+| **Auswahl:** Hervorhebung von Vorauswahl <br /> **Selection:** preselection highlighting  | ![#e1e114](https://placehold.co/40x40/e1e114/e1e114.png)  | `#e1e114` |
 | **Auswahl:** Hervorhebung von Auswahl | ![#005500](https://placehold.co/40x40/005500/005500.png)  | `#005500`|
 | **Hintergrundfarbe:** Einfache Farbe  | ![#f5f5f5](https://placehold.co/40x40/f5f5f5/f5f5f5.png)  | `#f5f5f5`|
 | **Baumansicht:** Objekt in Bearbeitung  | ![#00ff7f](https://placehold.co/40x40/00ff7f/00ff7f.png) | `#00ff7f` |

@@ -1,4 +1,4 @@
-| Menu:Typ | Vorschau Preview | Hex-Code |
+| Menu:Typ | Preview | Hex-Code |
 | ------------- | ------------- | ---- |
 | **Anzeige: Farben** <br /> **Display: Colors**   | | |
 | **Auswahl:** Hervorhebung von Vorauswahl <br /> **Selection:** preselection highlighting  | ![#e1e114](https://placehold.co/40x40/e1e114/e1e114.png)  | `#e1e114` |

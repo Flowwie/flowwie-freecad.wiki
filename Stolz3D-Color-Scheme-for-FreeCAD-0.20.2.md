@@ -1,4 +1,4 @@
-| First Header  | Second Header | Third |
+| Menü:Typ | Vorschau | Hex-Code |
 | ------------- | ------------- | ---- |
 | **Anzeige: Farben**  | | |
 | **Auswahl:** Hervorhebung von Vorauswahl  | ![#e1e114](https://placehold.co/40x40/e1e114/e1e114.png)  | `#e1e114` |

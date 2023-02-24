@@ -1,4 +1,4 @@
 | First Header  | Second Header |
 | ------------- | ------------- |
-| **Anzeige: Farben::  | Content Cell  |
+| **Anzeige: Farben**  | Content Cell  |
 | **Auswahl:** Hervorhebung von Vorauswahl  | ![#e1e114](https://placehold.co/15x15/e1e114/e1e114.png) `#e1e114` |

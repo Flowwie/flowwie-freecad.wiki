@@ -1,5 +1,5 @@
 | First Header  | Second Header | Third |
-| ------------- | ------------- |
+| ------------- | ------------- | ---- |
 | **Anzeige: Farben**  | **Vorschau und hex code**  | Hex Code |
 | **Auswahl:** Hervorhebung von Vorauswahl  | ![#e1e114](https://placehold.co/40x40/e1e114/e1e114.png) `#e1e114` |
 | **Auswahl:** Hervorhebung von Auswahl | ![#005500](https://placehold.co/15x15/005500/005500.png) `#005500` |
